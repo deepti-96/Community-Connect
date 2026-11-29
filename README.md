@@ -1,4 +1,4 @@
-# Community Connect — Professional Networking Platform
+# Community Connect - Professional Networking Platform
 
 > A LinkedIn-inspired community platform to share achievements, resources, and opinions — built for teams staying connected in distributed work environments.
 
