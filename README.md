@@ -119,7 +119,7 @@ firebase deploy
 
 ---
 
-## Future Improvements
+## Future Improvements 
 
 - Like and comment on posts
 - Follow/unfollow community members
